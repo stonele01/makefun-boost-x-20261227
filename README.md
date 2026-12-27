@@ -1,8 +1,8 @@
 # Boost X Entry
 
 [![Boost X Daily](https://make.fun/badge/boost-x-daily-20261226-2000.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000)
-![Rank](https://make.fun/badge/boost-x-daily-20261226-2000/stonele01/makefun-boost-x-20261226/rank.svg)
-![Reward](https://make.fun/badge/boost-x-daily-20261226-2000/stonele01/makefun-boost-x-20261226/reward.svg)
+![Rank](https://make.fun/badge/boost-x-daily-20261226-2000/stonele01/makefun-boost-x-20261227/rank.svg)
+![Reward](https://make.fun/badge/boost-x-daily-20261226-2000/stonele01/makefun-boost-x-20261227/reward.svg)
 
 [View the boost-x-daily-20261226-2000 competition on make.fun](https://make.fun/bounty/boost-x-daily-20261226-2000)
 
